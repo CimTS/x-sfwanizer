@@ -1,0 +1,7 @@
+# Generated reports, personal word lists & local archives
+sfwanizer_report.html
+*.zip
+*.json
+*terms*.txt
+__pycache__/
+*.pyc
